@@ -1,0 +1,6 @@
+{
+  "name": "SocialSphere 2.0",
+  "description": "Connect. Create. Share. Discover. A full-stack social media platform with real-time feeds, short videos, direct messaging, and creator profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
